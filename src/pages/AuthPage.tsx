@@ -63,7 +63,7 @@ const AuthPage = observer(({ setToken }: { setToken: (token: string) => void }) 
       <a className="da-skip" href="#sign-in">Skip to sign in</a>
       <header className="da-header">
         <Link className="da-brand" to="/" aria-label="IntelliFarms home">
-          <img src="/images/digital-agronomist-mark.png" alt="" width="58" height="52" />
+          <img src="/images/intellifarms-mark.png" alt="" width="52" height="52" />
           <span>IntelliFarms<small>by KROM</small></span>
         </Link>
         <Link className="da-auth-back" to="/"><ArrowBackRounded aria-hidden="true" /> Back to IntelliFarms</Link>
@@ -82,7 +82,7 @@ const AuthPage = observer(({ setToken }: { setToken: (token: string) => void }) 
             <li><CloudOutlined aria-hidden="true" /><span>{mode === 'admin' ? 'Understand activity and notification preferences' : 'Weather updates on a schedule that suits you'}</span></li>
             <li><SupportAgentRounded aria-hidden="true" /><span>{mode === 'admin' ? 'Review conversations and offer a helping hand' : 'Helpful technology, with people behind it'}</span></li>
           </ul>
-          <div className="da-auth-brand-note"><img src="/images/digital-agronomist-mark.png" alt="" width="72" height="64" /><div>Rooted in your everyday.<small>Practical guidance. More informed farming.</small></div></div>
+          <div className="da-auth-brand-note"><img src="/images/intellifarms-mark.png" alt="" width="64" height="64" /><div>Rooted in your everyday.<small>Practical guidance. More informed farming.</small></div></div>
         </section>
         <section className="da-auth-card" id="sign-in" aria-labelledby="sign-in-title">
           <span className="da-auth-card-icon">{mode === 'admin' ? <LockOutlined aria-hidden="true" /> : <GrassRounded aria-hidden="true" />}</span>

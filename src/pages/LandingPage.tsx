@@ -49,7 +49,7 @@ export default function LandingPage() {
       <a className="da-skip" href="#main">Skip to content</a>
       <header className="da-header">
         <Link className="da-brand" to="/" aria-label="IntelliFarms home">
-          <img src="/images/digital-agronomist-mark.png" alt="" width="58" height="52" />
+          <img src="/images/intellifarms-mark.png" alt="" width="52" height="52" />
           <span>IntelliFarms<small>by KROM</small></span>
         </Link>
         <nav className="da-nav" aria-label="Main navigation">
@@ -87,7 +87,7 @@ export default function LandingPage() {
             </div>
             <div className="da-chat-preview" aria-label="Illustrative WhatsApp conversation">
               <div className="da-chat-heading">
-                <img src="/images/digital-agronomist-mark.png" alt="" width="39" height="35" />
+                <img src="/images/intellifarms-mark.png" alt="" width="35" height="35" />
                 <div><strong>IntelliFarms</strong><span>Your farming companion</span></div>
                 <ChatBubbleOutlineRounded aria-hidden="true" />
               </div>
@@ -176,7 +176,7 @@ export default function LandingPage() {
         </section>
 
         <section className="da-final-cta da-container" aria-labelledby="cta-title">
-          <img src="/images/digital-agronomist-mark.png" alt="" width="88" height="78" loading="lazy" />
+          <img src="/images/intellifarms-mark.png" alt="" width="78" height="78" loading="lazy" />
           <p className="da-eyebrow">A new way to keep growing</p>
           <h2 id="cta-title">The next question about your farm?<br />Start with a conversation.</h2>
           <p>Explore IntelliFarms, your farming companion by KROM.</p>
@@ -187,7 +187,7 @@ export default function LandingPage() {
 
       <footer className="da-footer da-container">
         <div className="da-footer-top">
-          <Link className="da-brand" to="/"><img src="/images/digital-agronomist-mark.png" alt="" width="48" height="43" /><span>IntelliFarms<small>by KROM</small></span></Link>
+          <Link className="da-brand" to="/"><img src="/images/intellifarms-mark.png" alt="" width="43" height="43" /><span>IntelliFarms<small>by KROM</small></span></Link>
           <p>Practical guidance. More informed farming.</p>
           <a className="da-inline-link" href="https://www.kromsystems.com" target="_blank" rel="noopener noreferrer">Meet KROM <ArrowForwardRounded aria-hidden="true" /></a>
         </div>

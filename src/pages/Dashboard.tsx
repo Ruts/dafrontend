@@ -79,7 +79,7 @@ export default function Dashboard({ token }: { token: string }) {
       <a className="da-farmer-skip" href="#farmer-content">Skip to content</a>
       <aside className="da-farmer-sidebar">
         <Link className="da-farmer-brand" to="/">
-          <img src="/images/digital-agronomist-mark.png" alt="" width="58" height="52" />
+          <img src="/images/intellifarms-mark.png" alt="" width="52" height="52" />
           <span>IntelliFarms<small>by KROM</small></span>
         </Link>
         <div className="da-farmer-workspace">YOUR FARM WORKSPACE</div>
