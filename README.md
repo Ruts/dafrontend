@@ -1,4 +1,4 @@
-# 🌱 Digital Agronomist Frontend
+# 🌱 IntelliFarms Frontend
 
 Available at: https://blue-ground-0d23b180f.1.azurestaticapps.net
 

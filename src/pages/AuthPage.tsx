@@ -62,11 +62,11 @@ const AuthPage = observer(({ setToken }: { setToken: (token: string) => void }) 
     <div className="da-landing da-auth">
       <a className="da-skip" href="#sign-in">Skip to sign in</a>
       <header className="da-header">
-        <Link className="da-brand" to="/" aria-label="Digital Agronomist home">
+        <Link className="da-brand" to="/" aria-label="IntelliFarms home">
           <img src="/images/digital-agronomist-mark.png" alt="" width="58" height="52" />
-          <span>Digital Agronomist<small>by KROM</small></span>
+          <span>IntelliFarms<small>by KROM</small></span>
         </Link>
-        <Link className="da-auth-back" to="/"><ArrowBackRounded aria-hidden="true" /> Back to Digital Agronomist</Link>
+        <Link className="da-auth-back" to="/"><ArrowBackRounded aria-hidden="true" /> Back to IntelliFarms</Link>
       </header>
       <main className="da-auth-main da-container">
         <section className="da-auth-story" aria-labelledby="welcome-title">
@@ -179,7 +179,7 @@ function StackForm({ email, password, busy, error, setEmail, setPassword, submit
   setEmail: (value: string) => void; setPassword: (value: string) => void; submit: () => void;
 }) {
   return <Box component="form" onSubmit={event => { event.preventDefault(); submit(); }}>
-    <Typography variant="body2" color="text.secondary">Use your authorised email account to manage Digital Agronomist.</Typography>
+    <Typography variant="body2" color="text.secondary">Use your authorised email account to manage IntelliFarms.</Typography>
     {error && <Alert severity="error" sx={{ mt: 2 }}>{error}</Alert>}
     <TextField required fullWidth type="email" label="Email" autoComplete="username" margin="normal"
       value={email} onChange={event => setEmail(event.target.value)} />

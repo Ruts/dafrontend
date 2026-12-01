@@ -433,7 +433,7 @@ export default function AdminPortal({ token, setToken }: {
   }
   return <ThemeProvider theme={portalTheme}><Box sx={{ minHeight: '100vh', width: '100vw', maxWidth: '100vw', bgcolor: '#fcfbf6', color: 'text.primary' }}>
     <AppBar position="static" sx={{ bgcolor: '#245b36' }}><Toolbar sx={{ gap: 2, flexWrap: 'wrap', py: 1 }}>
-      <Typography variant="h6" sx={{ flexGrow: 1 }}>Digital Agronomist | {account?.role === 'admin' ? 'Administration' : 'Staff'}</Typography>
+      <Typography variant="h6" sx={{ flexGrow: 1 }}>IntelliFarms | {account?.role === 'admin' ? 'Administration' : 'Staff'}</Typography>
       {account && <Typography>{account.name}</Typography>}
       <Button color="inherit" onClick={logout}>Sign out</Button>
     </Toolbar></AppBar>

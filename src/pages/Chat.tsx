@@ -142,7 +142,7 @@ export default function Chat({ token }: { token: string }) {
               {formatted(item.message)}
             </Box>
             <Typography variant="caption" color="text.secondary">
-              {item.role === 'user' ? 'You' : item.senderType === 'staff' ? 'Support team' : 'Digital Agronomist'}
+              {item.role === 'user' ? 'You' : item.senderType === 'staff' ? 'Support team' : 'IntelliFarms'}
               {' - '}{new Date(item.timestamp).toLocaleString()}
               {item.channel === 'portal' ? ' - Portal' : ''}
               {item.status === 'delivery_unknown' ? ' - Delivery not confirmed' : ''}

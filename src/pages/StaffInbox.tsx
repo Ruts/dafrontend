@@ -209,7 +209,7 @@ export default function StaffInbox({ token }: { token: string }) {
         Private farmer information, newest first. WhatsApp includes registration,
         advice and forecasts from inbox activation onward. Accepted means Meta accepted the
         send, not confirmed delivery. Login codes are redacted. Select one farmer to take over
-        and reply as Digital Agronomist. Staff identity is recorded internally.
+        and reply as IntelliFarms. Staff identity is recorded internally.
       </Alert>
       <Stack direction="row" spacing={2} mb={2} flexWrap="wrap" useFlexGap>
         <TextField select label="Message source" value={source} disabled={busy || acting}
@@ -242,7 +242,7 @@ export default function StaffInbox({ token }: { token: string }) {
                 ? `Free-text replies allowed until ${new Date(conversation.replyWindowEndsAt).toLocaleString()}.`
                 : 'The 24-hour WhatsApp reply window is closed. Ask the farmer to message first. Proactive contact outside this window requires an approved Meta template; template outreach is not available in this inbox yet.'}
             </Typography>
-            <TextField fullWidth multiline minRows={3} label="Staff reply from Digital Agronomist"
+            <TextField fullWidth multiline minRows={3} label="Staff reply from IntelliFarms"
               value={draft} onChange={event => setDraft(event.target.value)}
               disabled={acting || !conversation.paused || !!sendAttempt}
               slotProps={{ htmlInput: { maxLength: 4096 } }} />
@@ -264,7 +264,7 @@ export default function StaffInbox({ token }: { token: string }) {
             <CardContent>
               <Typography variant="subtitle2">
                 {item.owner} | {item.direction === 'inbound' ? 'Farmer'
-                  : item.senderType === 'staff' ? `Staff ${item.staffPhone ?? ''}` : 'Digital Agronomist'}
+                  : item.senderType === 'staff' ? `Staff ${item.staffPhone ?? ''}` : 'IntelliFarms'}
                 {' | '}{new Date(item.timestamp).toLocaleString()} | {item.status}
               </Typography>
               {source === 'whatsapp' && /^\+?[1-9]\d{7,14}$/.test(item.owner)

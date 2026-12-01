@@ -22,7 +22,7 @@ const features = [
 
 const questions = [
   { question: 'Do I need to download another app?', answer: 'No separate mobile app is needed. Start the conversation in WhatsApp and use your browser when you want to manage your farm details in the portal.' },
-  { question: 'How do I create an account?', answer: 'Send a message to Digital Agronomist on WhatsApp. The guided conversation asks for consent and helps you add your profile and farm information. Our Meta app is published; live WhatsApp delivery checks are still in progress.' },
+  { question: 'How do I create an account?', answer: 'Send a message to IntelliFarms on WhatsApp. The guided conversation asks for consent and helps you add your profile and farm information. Our Meta app is published; live WhatsApp delivery checks are still in progress.' },
   { question: 'Can a photo tell me exactly what is wrong with my crop?', answer: 'No. A photo and your description can help explore possible causes, but AI advice can be wrong and cannot confirm a diagnosis. Check consequential decisions with a qualified local agronomist and follow approved product labels.' },
   { question: 'Can I change or stop weather messages?', answer: 'Yes. Choose daily, every other day or weekly in your preferences. Send STOP in WhatsApp to disable weather notifications. Stopping notifications does not delete your account.' },
   { question: 'How do I sign in to the farmer portal?', answer: 'After registering on WhatsApp, send LOGIN to get a portal code. Open Farmer login, enter your phone number including the country code, and verify your code. Staff use a separate email and password sign-in.' },
@@ -48,9 +48,9 @@ export default function LandingPage() {
     <div className="da-landing">
       <a className="da-skip" href="#main">Skip to content</a>
       <header className="da-header">
-        <Link className="da-brand" to="/" aria-label="Digital Agronomist home">
+        <Link className="da-brand" to="/" aria-label="IntelliFarms home">
           <img src="/images/digital-agronomist-mark.png" alt="" width="58" height="52" />
-          <span>Digital Agronomist<small>by KROM</small></span>
+          <span>IntelliFarms<small>by KROM</small></span>
         </Link>
         <nav className="da-nav" aria-label="Main navigation">
           <a href="#how-it-works">How it works</a>
@@ -88,7 +88,7 @@ export default function LandingPage() {
             <div className="da-chat-preview" aria-label="Illustrative WhatsApp conversation">
               <div className="da-chat-heading">
                 <img src="/images/digital-agronomist-mark.png" alt="" width="39" height="35" />
-                <div><strong>Digital Agronomist</strong><span>Your farming companion</span></div>
+                <div><strong>IntelliFarms</strong><span>Your farming companion</span></div>
                 <ChatBubbleOutlineRounded aria-hidden="true" />
               </div>
               <div className="da-chat-body">
@@ -113,7 +113,7 @@ export default function LandingPage() {
           <div className="da-section-heading">
             <p className="da-eyebrow">From a first hello to your next growing season</p>
             <h2 id="how-title">Less figuring out the technology.<br />More focusing on your farm.</h2>
-            <p>You bring the local knowledge. Digital Agronomist helps you explore what to do next.</p>
+            <p>You bring the local knowledge. IntelliFarms helps you explore what to do next.</p>
           </div>
           <ol className="da-steps">
             <li><span>01</span><h3>Say hello on WhatsApp.</h3><p>Start a conversation, review consent and create your farmer profile. No lengthy form to begin.</p></li>
@@ -179,7 +179,7 @@ export default function LandingPage() {
           <img src="/images/digital-agronomist-mark.png" alt="" width="88" height="78" loading="lazy" />
           <p className="da-eyebrow">A new way to keep growing</p>
           <h2 id="cta-title">The next question about your farm?<br />Start with a conversation.</h2>
-          <p>Explore Digital Agronomist, your farming companion by KROM.</p>
+          <p>Explore IntelliFarms, your farming companion by KROM.</p>
           <WhatsAppLink secondary />
           <span className="da-final-note">Meta app published. Live WhatsApp delivery verification in progress.</span>
         </section>
@@ -187,7 +187,7 @@ export default function LandingPage() {
 
       <footer className="da-footer da-container">
         <div className="da-footer-top">
-          <Link className="da-brand" to="/"><img src="/images/digital-agronomist-mark.png" alt="" width="48" height="43" /><span>Digital Agronomist<small>by KROM</small></span></Link>
+          <Link className="da-brand" to="/"><img src="/images/digital-agronomist-mark.png" alt="" width="48" height="43" /><span>IntelliFarms<small>by KROM</small></span></Link>
           <p>Practical guidance. More informed farming.</p>
           <a className="da-inline-link" href="https://www.kromsystems.com" target="_blank" rel="noopener noreferrer">Meet KROM <ArrowForwardRounded aria-hidden="true" /></a>
         </div>
@@ -199,7 +199,7 @@ export default function LandingPage() {
           <a href="https://www.kromsystems.com/data-deletion">Data deletion</a>
           <a href="mailto:info@kromsystems.com">Contact</a>
         </nav>
-        <p className="da-copyright">&copy; {new Date().getFullYear()} KROM Systems Kenya Limited. Digital Agronomist is a KROM product.</p>
+        <p className="da-copyright">&copy; {new Date().getFullYear()} KROM Systems Kenya Limited. IntelliFarms is a KROM product.</p>
       </footer>
     </div>
   );

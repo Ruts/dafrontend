@@ -80,7 +80,7 @@ export default function Dashboard({ token }: { token: string }) {
       <aside className="da-farmer-sidebar">
         <Link className="da-farmer-brand" to="/">
           <img src="/images/digital-agronomist-mark.png" alt="" width="58" height="52" />
-          <span>Digital Agronomist<small>by KROM</small></span>
+          <span>IntelliFarms<small>by KROM</small></span>
         </Link>
         <div className="da-farmer-workspace">YOUR FARM WORKSPACE</div>
         <nav aria-label="Farmer navigation">
@@ -101,7 +101,7 @@ export default function Dashboard({ token }: { token: string }) {
         <header className="da-farmer-header">
           <div><Typography variant="overline">FARMER PORTAL</Typography>
             <Typography fontWeight={650}>{person?.name || 'Your farm, connected.'}</Typography></div>
-          <Chip label="Digital Agronomist" variant="outlined" />
+          <Chip label="IntelliFarms" variant="outlined" />
         </header>
         <main id="farmer-content" className="da-farmer-content" tabIndex={-1}>
           <section className="da-farmer-welcome">
@@ -143,7 +143,7 @@ export default function Dashboard({ token }: { token: string }) {
               This service is no longer available for your farms. Choose another section.
             </Alert>}
           </>}
-          <footer className="da-farmer-footer">Digital Agronomist by KROM
+          <footer className="da-farmer-footer">IntelliFarms by KROM
             <a href="https://www.kromsystems.com/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy policy</a>
           </footer>
         </main>
